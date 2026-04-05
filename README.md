@@ -1,0 +1,2 @@
+# Josimarpaineladmin
+Um script legal
